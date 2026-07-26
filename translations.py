@@ -1,0 +1,46 @@
+"""Central bilingual text catalog for Dostino.
+
+User-facing copy should be read from here through bot.tr/local where practical.
+Admin-only copy can remain Persian-first because the current admin product is Persian.
+"""
+
+TRANSLATIONS = {
+    "search_title_fa": "🎲 پروفایل پیشنهادی رندوم",
+    "search_title_en": "🎲 Random profile suggestion",
+    "search_empty_fa": "فعلاً پروفایل عکس‌دار جدیدی با فیلترهای فعلی پیدا نشد.",
+    "search_empty_en": "No new approved photo profile matches your current filters.",
+    "profile_previous_empty_fa": "هنوز پروفایل قبلی برای نمایش نداری. از 🔍 جستجو شروع کن.",
+    "profile_previous_empty_en": "You have no previous profiles yet. Start with 🔍 Search.",
+    "support_title_fa": "🎫 پشتیبانی تیکتی",
+    "support_title_en": "🎫 Ticket Support",
+    "vip_title_fa": "⭐ اشتراک VIP",
+    "vip_title_en": "⭐ VIP Membership",
+    "payment_title_fa": "💳 پرداخت",
+    "payment_title_en": "💳 Payment",
+    "report_reason_prompt_fa": "دلیل گزارش را انتخاب کن:",
+    "report_reason_prompt_en": "Choose the report reason:",
+    "super_like_choose_fa": "💎 نوع سوپرلایک را انتخاب کن:",
+    "super_like_choose_en": "💎 Choose your Super Like style:",
+    "super_like_store_fa": "🛒 برای سوپرلایک بیشتر، از بخش ⭐ VIP پک سوپرلایک بخر.",
+    "super_like_store_en": "🛒 For more Super Likes, buy a Super Like pack from ⭐ VIP.",
+    "ticket_search_prompt_fa": "🔎 شماره تیکت، آیدی کاربر، موضوع یا کلمه‌ای از متن تیکت را بفرست.",
+    "ticket_search_prompt_en": "🔎 Send ticket ID, user ID, subject, or a keyword from ticket messages.",
+    "generic_cancelled_fa": "✅ عملیات فعلی لغو شد.",
+    "generic_cancelled_en": "✅ Current operation cancelled.",
+    "generic_back_fa": "🔙 برگشتی به منوی اصلی.",
+    "generic_back_en": "🔙 Back to main menu.",
+    "banned_fa": "⛔ حساب شما بن شده است.",
+    "banned_en": "⛔ Your account has been banned.",
+    "settings_title_fa": "⚙️ تنظیمات",
+    "settings_title_en": "⚙️ Settings",
+    "support_intro_fa": "🎫 پشتیبانی تیکتی\nمی‌توانی تیکت دسته‌بندی‌شده بسازی، متن یا عکس بفرستی و پاسخ ادمین را همینجا دریافت کنی.",
+    "support_intro_en": "🎫 Ticket Support\nCreate categorized tickets, send text/photos, and receive admin replies here.",
+    "filters_saved_fa": "✅ فیلتر ذخیره شد.",
+    "filters_saved_en": "✅ Filter saved.",
+    "profile_enabled_fa": "✅ پروفایل دوباره فعال شد.",
+    "profile_enabled_en": "✅ Profile enabled again.",
+    "profile_disabled_fa": "⏸ پروفایل غیرفعال شد و در جستجو نمایش داده نمی‌شود.",
+    "profile_disabled_en": "⏸ Profile disabled and will not be shown in search.",
+    "delete_done_fa": "🗑 حساب شما حذف شد. برای شروع دوباره /start بزن.",
+    "delete_done_en": "🗑 Your account was deleted. Send /start to begin again.",
+}

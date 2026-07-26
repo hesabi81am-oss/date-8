@@ -1,0 +1,15 @@
+# Self-contained Railway production requirements.
+# Keep this file independent from requirements.lock.txt so Railway/Nixpacks can
+# build even when a web upload omits the optional lockfile.
+python-telegram-bot==22.5
+python-dotenv==1.2.2
+fastapi==0.128.2
+uvicorn==0.48.0
+python-multipart==0.0.29
+httpx==0.28.1
+Pillow==12.2.0
+opencv-python-headless==4.13.0.92
+numpy==2.3.5
+pytesseract==0.3.13
+redis==5.2.1
+boto3==1.43.18
